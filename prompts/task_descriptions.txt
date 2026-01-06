@@ -1,0 +1,13 @@
+Generate task descriptions for enterprise project management.
+
+Guidelines:
+- 30% of tasks should have no description
+- 40% should have short descriptions (1–2 sentences)
+- 30% should be detailed, including bullet points if needed
+
+Tone:
+- Professional
+- Internal team communication
+- Clear and actionable
+
+Avoid marketing language.

@@ -1,0 +1,201 @@
+Table: organizations
+
+- organization_id
+  Purpose: uniquely identifies the company
+
+- name
+  Purpose: name of the company
+
+- created_at
+  Purpose: when the organization was created
+
+Table: teams
+
+- team_id
+  Purpose: uniquely identifies a team
+
+- organization_id
+  Purpose: tells which organization this team belongs to
+
+- name
+  Purpose: name of the team (example: Backend, Marketing)
+
+- created_at
+  Purpose: when the team was created
+
+Table: users
+
+- user_id
+  Purpose: uniquely identifies a user
+
+- organization_id
+  Purpose: tells which organization the user belongs to
+
+- full_name
+  Purpose: name of the employee
+
+- email
+  Purpose: work email of the user
+
+- role
+  Purpose: job role (example: Engineer, PM, Designer, Marketer)
+
+- created_at
+  Purpose: when the user joined the organization
+
+Table: team_memberships
+
+- team_membership_id
+  Purpose: uniquely identifies a team membership
+
+- team_id
+  Purpose: tells which team the user belongs to
+
+- user_id
+  Purpose: tells which user is part of the team
+
+- joined_at
+  Purpose: when the user joined the team
+
+Table: projects
+
+- project_id
+  Purpose: uniquely identifies a project
+
+- organization_id
+  Purpose: tells which organization this project belongs to
+
+- team_id
+  Purpose: tells which team owns the project
+
+- name
+  Purpose: name of the project (example: Q1 Product Launch)
+
+- project_type
+  Purpose: type of project (example: Engineering, Marketing, Operations)
+
+- start_date
+  Purpose: when the project starts
+
+- end_date
+  Purpose: when the project ends (can be empty)
+
+- created_at
+  Purpose: when the project was created
+
+Table: sections
+
+- section_id
+  Purpose: uniquely identifies a section
+
+- project_id
+  Purpose: tells which project this section belongs to
+
+- name
+  Purpose: name of the section (example: To Do, In Progress, Done)
+
+- position
+  Purpose: order of the section inside the project
+
+Table: tasks
+
+- task_id
+  Purpose: uniquely identifies a task
+
+- project_id
+  Purpose: tells which project this task belongs to
+
+- section_id
+  Purpose: tells which section this task is in
+
+- parent_task_id
+  Purpose: links this task to a parent task (used for subtasks, empty for main tasks)
+
+- name
+  Purpose: short title of the task
+
+- description
+  Purpose: detailed explanation of the task (can be empty)
+
+- assignee_id
+  Purpose: user assigned to the task (can be empty)
+
+- due_date
+  Purpose: date when task should be completed (can be empty)
+
+- completed
+  Purpose: tells if the task is completed or not
+
+- created_at
+  Purpose: when the task was created
+
+- completed_at
+  Purpose: when the task was completed (only if completed)
+
+Table: comments
+
+- comment_id
+  Purpose: uniquely identifies a comment
+
+- task_id
+  Purpose: tells which task this comment belongs to
+
+- user_id
+  Purpose: tells which user wrote the comment
+
+- content
+  Purpose: text of the comment
+
+- created_at
+  Purpose: when the comment was written
+
+Table: custom_field_definitions
+
+- custom_field_id
+  Purpose: uniquely identifies a custom field
+
+- project_id
+  Purpose: tells which project this custom field belongs to
+
+- name
+  Purpose: name of the custom field (example: Priority)
+
+- field_type
+  Purpose: type of field (example: enum, number, text)
+
+Table: custom_field_values
+
+- custom_field_value_id
+  Purpose: uniquely identifies a custom field value
+
+- custom_field_id
+  Purpose: tells which custom field this value belongs to
+
+- task_id
+  Purpose: tells which task this value is for
+
+- value
+  Purpose: actual value of the field (example: High, 5, Backend)
+
+Table: tags
+
+- tag_id
+  Purpose: uniquely identifies a tag
+
+- name
+  Purpose: name of the tag (example: Urgent, Bug)
+
+Table: task_tags
+
+- task_tag_id
+  Purpose: uniquely identifies a task–tag relationship
+
+- task_id
+  Purpose: tells which task has the tag
+
+- tag_id
+  Purpose: tells which tag is applied to the task
+
+
+
+

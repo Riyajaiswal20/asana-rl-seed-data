@@ -1,0 +1,13 @@
+Generate realistic enterprise task titles for a B2B SaaS company.
+
+Follow these patterns:
+- [Component] - [Action] - [Detail]
+- [Campaign] - [Deliverable]
+
+Examples:
+- Auth Service - Fix Token Expiry Bug
+- Q2 Marketing Campaign - Landing Page Assets
+- Backend API - Improve Response Latency
+
+Avoid generic names like "Task 1" or "Fix bug".
+Use professional, internal team language.

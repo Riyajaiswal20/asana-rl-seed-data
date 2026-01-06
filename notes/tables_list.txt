@@ -1,0 +1,37 @@
+Tables needed for Asana simulation:
+
+1. organizations
+   - Stores company information
+
+2. teams
+   - Stores team information
+
+3. users
+   - Stores employee information
+
+4. team_memberships
+   - Connects users to teams
+
+5. projects
+   - Stores projects created by teams
+
+6. sections
+   - Stores sections inside projects
+
+7. tasks
+   - Stores tasks and subtasks
+
+8. comments
+   - Stores comments on tasks
+
+9. custom_field_definitions
+   - Stores custom field types per project
+
+10. custom_field_values
+    - Stores actual values of custom fields for tasks
+
+11. tags
+    - Stores tag names
+
+12. task_tags
+    - Connects tasks and tags

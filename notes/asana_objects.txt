@@ -1,0 +1,31 @@
+Asana has the following main things:
+
+1. Organization
+   - The company itself
+
+2. Team
+   - Groups of people like Backend, Marketing, Operations
+
+3. User
+   - Employees who work in the company
+
+4. Project
+   - Big pieces of work like "Q1 Product Launch" or "Website Redesign"
+
+5. Section
+   - Parts of a project like "To Do", "In Progress", "Done"
+
+6. Task
+   - Actual work items assigned to people
+
+7. Subtask
+   - Smaller tasks inside a task
+
+8. Comment
+   - Messages written on tasks
+
+9. Custom Field
+   - Extra information like priority or effort
+
+10. Tag
+    - Labels like "Urgent" or "Bug"

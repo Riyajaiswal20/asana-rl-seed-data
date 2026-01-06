@@ -1,0 +1,12 @@
+This is a B2B SaaS company with around 7000 employees.
+
+The company uses Asana to manage:
+- Engineering work
+- Product development
+- Marketing campaigns
+- Operations tasks
+
+Employees work in teams.
+Teams work on projects.
+Projects contain tasks.
+Tasks may have subtasks, comments, and due dates.

@@ -1,0 +1,2 @@
+# No external dependencies required
+# Uses Python standard library only like sqlite3, random, datetime, uuid
